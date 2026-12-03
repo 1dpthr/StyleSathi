@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "856870737036",
+    "project_id": "stylesathi-9e7d6",
+    "storage_bucket": "stylesathi-9e7d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856870737036:android:c4218e2cc6a745c27417a9",
+        "android_client_info": {
+          "package_name": "com.stylesathi.customer_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "856870737036-5douoctotcpum0m4phkjrqaii8mojq8i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4Pt_9wjiI9Fs8BjvRtAL9frVRn89TbJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "856870737036-5douoctotcpum0m4phkjrqaii8mojq8i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "856870737036-hfqq5hv42vdkvjk53r1ifsp43psmugct.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.styleSathi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
